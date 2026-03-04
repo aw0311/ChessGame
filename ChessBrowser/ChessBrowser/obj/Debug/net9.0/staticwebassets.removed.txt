@@ -1,0 +1,3 @@
+C:\Users\adamw\Downloads\ChessBrowser\ChessBrowser\wwwroot\app.css
+C:\Users\adamw\Downloads\ChessBrowser\ChessBrowser\wwwroot\bootstrap\bootstrap.min.css
+C:\Users\adamw\Downloads\ChessBrowser\ChessBrowser\wwwroot\bootstrap\bootstrap.min.css.map

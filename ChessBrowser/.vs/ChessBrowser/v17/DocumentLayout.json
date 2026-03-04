@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGame\\ChessGame\\ChessBrowser\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84976219-6D67-4DB9-A9B5-E52957FE1E44}|ChessBrowser\\ChessBrowser.csproj|c:\\users\\adamw\\onedrive\\desktop\\chessgame\\chessgame\\chessbrowser\\chessbrowser\\components\\pages\\chessbrowser.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84976219-6D67-4DB9-A9B5-E52957FE1E44}|ChessBrowser\\ChessBrowser.csproj|solutionrelative:chessbrowser\\components\\pages\\chessbrowser.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84976219-6D67-4DB9-A9B5-E52957FE1E44}|ChessBrowser\\ChessBrowser.csproj|c:\\users\\adamw\\onedrive\\desktop\\chessgame\\chessgame\\chessbrowser\\chessbrowser\\components\\pgnparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84976219-6D67-4DB9-A9B5-E52957FE1E44}|ChessBrowser\\ChessBrowser.csproj|solutionrelative:chessbrowser\\components\\pgnparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84976219-6D67-4DB9-A9B5-E52957FE1E44}|ChessBrowser\\ChessBrowser.csproj|c:\\users\\adamw\\onedrive\\desktop\\chessgame\\chessgame\\chessbrowser\\chessbrowser\\components\\chessgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84976219-6D67-4DB9-A9B5-E52957FE1E44}|ChessBrowser\\ChessBrowser.csproj|solutionrelative:chessbrowser\\components\\chessgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84976219-6D67-4DB9-A9B5-E52957FE1E44}|ChessBrowser\\ChessBrowser.csproj|c:\\users\\adamw\\onedrive\\desktop\\chessgame\\chessgame\\chessbrowser\\chessbrowser\\components\\pages\\about.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{84976219-6D67-4DB9-A9B5-E52957FE1E44}|ChessBrowser\\ChessBrowser.csproj|solutionrelative:chessbrowser\\components\\pages\\about.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PgnParser.cs",
+              "DocumentMoniker": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGame\\ChessGame\\ChessBrowser\\ChessBrowser\\Components\\PgnParser.cs",
+              "RelativeDocumentMoniker": "ChessBrowser\\Components\\PgnParser.cs",
+              "ToolTip": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGame\\ChessGame\\ChessBrowser\\ChessBrowser\\Components\\PgnParser.cs",
+              "RelativeToolTip": "ChessBrowser\\Components\\PgnParser.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T21:56:12.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChessGame.cs",
+              "DocumentMoniker": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGame\\ChessGame\\ChessBrowser\\ChessBrowser\\Components\\ChessGame.cs",
+              "RelativeDocumentMoniker": "ChessBrowser\\Components\\ChessGame.cs",
+              "ToolTip": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGame\\ChessGame\\ChessBrowser\\ChessBrowser\\Components\\ChessGame.cs",
+              "RelativeToolTip": "ChessBrowser\\Components\\ChessGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T21:50:20.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "About.razor",
+              "DocumentMoniker": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGame\\ChessGame\\ChessBrowser\\ChessBrowser\\Components\\Pages\\About.razor",
+              "RelativeDocumentMoniker": "ChessBrowser\\Components\\Pages\\About.razor",
+              "ToolTip": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGame\\ChessGame\\ChessBrowser\\ChessBrowser\\Components\\Pages\\About.razor",
+              "RelativeToolTip": "ChessBrowser\\Components\\Pages\\About.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-02T20:30:59.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChessBrowser.razor.cs",
+              "DocumentMoniker": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGame\\ChessGame\\ChessBrowser\\ChessBrowser\\Components\\Pages\\ChessBrowser.razor.cs",
+              "RelativeDocumentMoniker": "ChessBrowser\\Components\\Pages\\ChessBrowser.razor.cs",
+              "ToolTip": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGame\\ChessGame\\ChessBrowser\\ChessBrowser\\Components\\Pages\\ChessBrowser.razor.cs",
+              "RelativeToolTip": "ChessBrowser\\Components\\Pages\\ChessBrowser.razor.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T20:30:55.694Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

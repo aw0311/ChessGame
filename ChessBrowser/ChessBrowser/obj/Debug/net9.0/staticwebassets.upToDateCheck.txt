@@ -1,0 +1,7 @@
+wwwroot\app.css
+wwwroot\bootstrap\bootstrap.min.css
+wwwroot\bootstrap\bootstrap.min.css.map
+wwwroot\favicon.png
+C:\Users\adamw\OneDrive\Desktop\ChessGame\ChessGame\ChessBrowser\ChessBrowser\wwwroot\bootstrap\bootstrap.min.css.map
+C:\Users\adamw\OneDrive\Desktop\ChessGame\ChessGame\ChessBrowser\ChessBrowser\wwwroot\bootstrap\bootstrap.min.css
+C:\Users\adamw\OneDrive\Desktop\ChessGame\ChessGame\ChessBrowser\ChessBrowser\wwwroot\app.css
