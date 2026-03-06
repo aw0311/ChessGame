@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "RycxiBqar5o=",
+  "dgSpecHash": "Gf9yhGIMoas=",
   "success": true,
-  "projectFilePath": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGame\\ChessGame\\ChessBrowser\\ChessBrowser\\ChessBrowser.csproj",
+  "projectFilePath": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGameGit\\ChessGame\\ChessBrowser\\ChessBrowser\\ChessBrowser.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\adamw\\.nuget\\packages\\bouncycastle.cryptography\\2.3.1\\bouncycastle.cryptography.2.3.1.nupkg.sha512",
     "C:\\Users\\adamw\\.nuget\\packages\\google.protobuf\\3.26.1\\google.protobuf.3.26.1.nupkg.sha512",

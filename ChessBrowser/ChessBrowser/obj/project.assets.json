@@ -1553,11 +1553,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGame\\ChessGame\\ChessBrowser\\ChessBrowser\\ChessBrowser.csproj",
+      "projectUniqueName": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGameGit\\ChessGame\\ChessBrowser\\ChessBrowser\\ChessBrowser.csproj",
       "projectName": "ChessBrowser",
-      "projectPath": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGame\\ChessGame\\ChessBrowser\\ChessBrowser\\ChessBrowser.csproj",
+      "projectPath": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGameGit\\ChessGame\\ChessBrowser\\ChessBrowser\\ChessBrowser.csproj",
       "packagesPath": "C:\\Users\\adamw\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGame\\ChessGame\\ChessBrowser\\ChessBrowser\\obj\\",
+      "outputPath": "C:\\Users\\adamw\\OneDrive\\Desktop\\ChessGameGit\\ChessGame\\ChessBrowser\\ChessBrowser\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
